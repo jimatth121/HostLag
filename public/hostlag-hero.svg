@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b2e"/>
+      <stop offset="50%" stop-color="#11113a"/>
+      <stop offset="100%" stop-color="#1a0f3b"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d3df0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b0b2e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="none" stroke="#1f1f52" stroke-width="1"/>
+      <rect x="14" y="10" width="52" height="60" fill="none" stroke="#1f1f52" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity="0.35"/>
+  <rect x="200" y="120" width="360" height="520" rx="18" fill="#0c0f35" stroke="#2a2a66"/>
+  <rect x="250" y="180" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="250" y="270" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="250" y="360" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="250" y="450" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="640" y="100" width="300" height="580" rx="20" fill="#0d123a" stroke="#2b2b6b"/>
+  <rect x="680" y="160" width="220" height="70" rx="10" fill="#121a55"/>
+  <rect x="680" y="260" width="220" height="70" rx="10" fill="#121a55"/>
+  <rect x="680" y="360" width="220" height="70" rx="10" fill="#121a55"/>
+  <rect x="680" y="460" width="220" height="70" rx="10" fill="#121a55"/>
+  <rect x="1050" y="160" width="360" height="520" rx="18" fill="#0c0f35" stroke="#2a2a66"/>
+  <rect x="1100" y="220" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="1100" y="310" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="1100" y="400" width="260" height="60" rx="8" fill="#11174f"/>
+  <rect x="1100" y="490" width="260" height="60" rx="8" fill="#11174f"/>
+  <circle cx="1320" cy="180" r="120" fill="#3d3df0" opacity="0.12"/>
+  <circle cx="350" cy="720" r="180" fill="#d7ff00" opacity="0.08"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+</svg>
