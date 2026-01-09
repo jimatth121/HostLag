@@ -11,7 +11,7 @@ export default function ContactPage() {
       <Header />
 
       <main>
-        <section className="relative overflow-hidden bg-[#07071a] text-white">
+        <section className="relative overflow-hidden bg-[#02020e] text-white">
           <div className="absolute inset-0">
             <Image
               src="/images/contact-us.jpg"

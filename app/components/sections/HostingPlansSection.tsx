@@ -6,6 +6,8 @@ const hostingPlans = [
     period: "/yr",
     featured: false,
     cta: "Order Now",
+    ctaHref:
+      "https://hostlag.com/client/index.php?rp=/store/shared-hosting/startup",
     features: [
       "5GB SSD",
       "10GB Bandwidth",
@@ -23,6 +25,8 @@ const hostingPlans = [
     period: "/yr",
     featured: false,
     cta: "Order Now",
+    ctaHref:
+      "https://hostlag.com/client/index.php?rp=/store/shared-hosting/medium",
     features: [
       "12GB SSD",
       "50GB Bandwidth",
@@ -40,6 +44,8 @@ const hostingPlans = [
     period: "/yr",
     featured: false,
     cta: "Order Now",
+    ctaHref:
+      "https://hostlag.com/client/index.php?rp=/store/shared-hosting/established",
     features: [
       "20GB SSD",
       "100GB Bandwidth",
@@ -57,6 +63,8 @@ const hostingPlans = [
     period: "/yr",
     featured: false,
     cta: "Order Now",
+    ctaHref:
+      "https://hostlag.com/client/index.php?rp=/store/shared-hosting/corporation",
     features: [
       "30GB SSD",
       "Unlimited Bandwidth",
@@ -74,6 +82,8 @@ const hostingPlans = [
     period: "/yr",
     featured: false,
     cta: "Order Now",
+    ctaHref:
+      "https://hostlag.com/client/index.php?rp=/store/shared-hosting/bluechip",
     features: [
       "40GB SSD",
       "Unlimited Bandwidth",
@@ -138,12 +148,12 @@ export default function HostingPlansSection() {
                     <li key={feature}>{feature}</li>
                   ))}
                 </ul>
-                <button
-                  type="button"
+                <a
+                  href={plan.ctaHref}
                   className={`mt-10 self-center rounded-full border px-8 py-3 text-sm font-semibold transition ${buttonClass}`}
                 >
                   {plan.cta}
-                </button>
+                </a>
               </article>
             );
           })}

@@ -17,17 +17,8 @@ const buildRegisterUrl = (value: string) => {
     .replace(/^https?:\/\//, "")
     .split("/")[0]
     .replace(/\s+/g, "");
-  const parts = sanitized.split(".").filter(Boolean);
 
-  if (parts.length >= 2) {
-    const sld = parts[0];
-    const tld = `.${parts.slice(1).join(".")}`;
-    return `${registerUrl}&sld=${encodeURIComponent(
-      sld
-    )}&tld=${encodeURIComponent(tld)}`;
-  }
-
-  return `${registerUrl}&sld=${encodeURIComponent(sanitized)}`;
+  return `${registerUrl}&query=${encodeURIComponent(sanitized)}`;
 };
 
 export default function Hero() {

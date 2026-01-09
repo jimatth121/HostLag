@@ -68,7 +68,7 @@ const navItems = [
       },
     ],
   },
-  { label: "Blog", href: "#" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact" },
 ];
 

@@ -1,5 +1,15 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Overview
+Hostlag is a marketing site for domain registration, web hosting, and IT services built on the Next.js App Router.
+
+- Hero domain search that forwards visitors to the Hostlag registration flow.
+- Shared hosting plans grid with pricing and feature lists.
+- Home page sections for getting started, IT solutions, why choose Hostlag, and a CTA.
+- Blog listing with pagination via `?page=` backed by a static posts list.
+- Contact page with support details, social links, and an OpenLayers map for the Ikeja office.
+- Shared header/footer with dropdown navigation and contact info.
+
 ## Getting Started
 
 First, run the development server:
